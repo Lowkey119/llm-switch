@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- macOS 15+ 本地网络隐私：不声明该键的 app 连局域网地址会被静默拒绝
+	     （connect 直接报错、不发 SYN，且系统不弹授权框）。本 app 的引擎探活与
+	     转发目标（如 http://10.0.0.102:8731）都在局域网，必须声明，否则
+	     打包版在装机机器上永远连不上引擎。 -->
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>llm-switch 需要访问局域网内的推理引擎后端，用于探活、模型扫描与请求转发。</string>
+</dict>
+</plist>
